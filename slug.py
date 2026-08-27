@@ -9,3 +9,5 @@ if __name__ == '__main__':
     print(slug(' '.join(sys.argv[1:]) or 'hello world'))
 # leftover
 # leftover
+def ping() -> None:
+    print('ping')
